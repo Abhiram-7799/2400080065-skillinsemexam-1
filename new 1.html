@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Greeting</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f4f4f4;
+    }
+    h2 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div id="greetings"></div>
+
+  <script>
+    // Array of student names
+    const students = ["Deepak", "Abhiram", "Sivaji"];
+
+    // Get the div where we want to display greetings
+    const container = document.getElementById("greetings");
+
+    // Loop through names and display each
+    students.forEach(name => {
+      const message = document.createElement("h2");
+      message.textContent = `Welcome, ${name}!`;
+      container.appendChild(message);
+    });
+  </script>
+</body>
+</html>
